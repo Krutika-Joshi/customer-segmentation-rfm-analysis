@@ -14,6 +14,11 @@ Customers were segmented into:
 
 ---
 
+## Dashboard Preview
+
+![Dashboard](dashboard.png)
+
+---
 ## Tools Used
 
 - Oracle SQL Developer
